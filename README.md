@@ -1,0 +1,1 @@
+This program creates a window with 100 colored balls that move around the screen. Each ball follows another randomly assigned "leader" ball. The balls wrap around the screen edges and continuously chase their assigned leaders.
